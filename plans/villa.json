@@ -1,0 +1,1526 @@
+{
+  "title": "Villa Mavi • 20×20",
+  "pool": {
+    "x": 2,
+    "z": 14,
+    "x2": 12,
+    "z2": 17,
+    "y": 1
+  },
+  "steps": [
+    {
+      "title": "Kuzeybatı köşesi ve temel",
+      "instruction": "Düz bir 20×20 alan seç. Altın ok kuzeybatı köşesinde. Güneydeki 4 merdiveni arka cepheye bakarak koy.",
+      "y": 0,
+      "areas": [
+        {
+          "block": "minecraft:white_concrete",
+          "x": 0,
+          "z": 0,
+          "x2": 19
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 0,
+          "z": 1,
+          "z2": 18
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 1,
+          "z": 18,
+          "x2": 19
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 19,
+          "z": 1,
+          "z2": 17
+        },
+        {
+          "block": "minecraft:oak_stairs",
+          "facing": "north",
+          "half": "bottom",
+          "x": 15,
+          "z": 19,
+          "x2": 18
+        }
+      ]
+    },
+    {
+      "title": "Havuz tabanı ve döşeme destekleri",
+      "instruction": "Güneydeki beyaz tabanı boşluksuz döşe. Kuzeyde döşemenin altına destek sıraları kur. Bu boşluklar kapalı kalacak.",
+      "y": 0,
+      "areas": [
+        {
+          "block": "minecraft:white_concrete",
+          "x": 1,
+          "z": 13,
+          "x2": 13,
+          "z2": 17
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 1,
+          "z": 12,
+          "x2": 13
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 1,
+          "z": 1,
+          "z2": 10
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 6,
+          "z": 1,
+          "z2": 10
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 12,
+          "z": 1,
+          "z2": 10
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 18,
+          "z": 1,
+          "z2": 10
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 15,
+          "z": 11,
+          "x2": 18
+        }
+      ]
+    },
+    {
+      "title": "Zemin kat • beyaz kaide",
+      "instruction": "Kuzey kenarından güneye doğru ilerle. Binanın kenarını betonla, salon ve mutfak zeminini meşeyle kapla.",
+      "y": 1,
+      "areas": [
+        {
+          "block": "minecraft:white_concrete",
+          "x": 0,
+          "z": 0,
+          "x2": 19
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 0,
+          "z": 1,
+          "x2": 1,
+          "z2": 10
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 18,
+          "z": 1,
+          "x2": 19,
+          "z2": 10
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 2,
+          "z": 1,
+          "x2": 17
+        },
+        {
+          "block": "minecraft:oak_planks",
+          "x": 2,
+          "z": 2,
+          "x2": 17,
+          "z2": 9
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 2,
+          "z": 10,
+          "x2": 17
+        }
+      ]
+    },
+    {
+      "title": "Havuz kenarı ve giriş terası",
+      "instruction": "Havuzun 11×4 iç kısmını boş bırak. Meşe terası beyaz kenarın çevresine döşe. Giriş basamaklarını arka cepheye doğru yükselt.",
+      "y": 1,
+      "areas": [
+        {
+          "block": "minecraft:oak_planks",
+          "x": 0,
+          "z": 11,
+          "x2": 19
+        },
+        {
+          "block": "minecraft:oak_planks",
+          "x": 0,
+          "z": 12,
+          "z2": 18
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 1,
+          "z": 12,
+          "x2": 13,
+          "z2": 13
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 1,
+          "z": 14,
+          "z2": 17
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 13,
+          "z": 14,
+          "z2": 17
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 1,
+          "z": 18,
+          "x2": 13
+        },
+        {
+          "block": "minecraft:oak_planks",
+          "x": 14,
+          "z": 12,
+          "x2": 19,
+          "z2": 17
+        },
+        {
+          "block": "minecraft:oak_planks",
+          "x": 14,
+          "z": 18
+        },
+        {
+          "block": "minecraft:oak_stairs",
+          "facing": "north",
+          "half": "bottom",
+          "x": 15,
+          "z": 18,
+          "x2": 18
+        },
+        {
+          "block": "minecraft:oak_planks",
+          "x": 19,
+          "z": 18
+        }
+      ]
+    },
+    {
+      "title": "Havuz ve güney bordürü",
+      "instruction": "Hızlı kurulum suyu ekler. Elle yapıyorsan bordürü tamamla, 2×2 sonsuz su kaynağı kur ve havuzun iki bitişik kenarını suyla doldur.",
+      "y": 1,
+      "areas": [
+        {
+          "block": "minecraft:white_concrete",
+          "x": 0,
+          "z": 19,
+          "x2": 13
+        }
+      ]
+    },
+    {
+      "title": "Giriş katı • 1. sıra",
+      "instruction": "Dört köşeyi beyaz betonla başlat. Soyulmuş meşe kütüklerini dik koy. Güneydeki iki geçidi açık tut.",
+      "y": 2,
+      "areas": [
+        {
+          "block": "minecraft:white_concrete",
+          "x": 1,
+          "z": 1,
+          "z2": 2
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 1,
+          "z": 3,
+          "z2": 7
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 1,
+          "z": 8
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 1,
+          "z": 9,
+          "z2": 10
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 18,
+          "z": 1,
+          "z2": 2
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 18,
+          "z": 3,
+          "z2": 7
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 18,
+          "z": 8
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 18,
+          "z": 9,
+          "z2": 10
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 2,
+          "z": 1,
+          "x2": 3
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 4,
+          "z": 1,
+          "x2": 10
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 11,
+          "z": 1,
+          "x2": 13
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 14,
+          "z": 1,
+          "x2": 17
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 2,
+          "z": 10,
+          "x2": 5
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 8,
+          "z": 10,
+          "x2": 11
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 12,
+          "z": 10
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 13,
+          "z": 10,
+          "x2": 15
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 13,
+          "z": 11
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 15,
+          "z": 11
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 12,
+          "z": 2,
+          "z2": 5
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 12,
+          "z": 6
+        }
+      ]
+    },
+    {
+      "title": "Meşe merdiven • 1. basamak",
+      "instruction": "Meşe tahtalarını döşe. Girişten arka cepheye doğru bakıp iki meşe merdiveni düz koy. Basamaklar arka cepheye doğru yükselsin.",
+      "y": 2,
+      "areas": [
+        {
+          "block": "minecraft:oak_planks",
+          "x": 3,
+          "z": 4,
+          "x2": 4,
+          "z2": 7
+        },
+        {
+          "block": "minecraft:oak_stairs",
+          "facing": "north",
+          "half": "bottom",
+          "x": 3,
+          "z": 8,
+          "x2": 4
+        },
+        {
+          "block": "minecraft:oak_planks",
+          "x": 14,
+          "z": 2,
+          "x2": 16
+        },
+        {
+          "block": "minecraft:oak_planks",
+          "x": 14,
+          "z": 5,
+          "x2": 16
+        }
+      ]
+    },
+    {
+      "title": "Giriş katı • 2. sıra",
+      "instruction": "Camları aynı çizgide yükselt. Salonun havuza çıkan açıklığını ve sağdaki iki blok genişliğindeki ana girişi kapatma.",
+      "y": 3,
+      "areas": [
+        {
+          "block": "minecraft:white_concrete",
+          "x": 1,
+          "z": 1,
+          "z2": 2
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 1,
+          "z": 3,
+          "z2": 7
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 1,
+          "z": 8
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 1,
+          "z": 9,
+          "z2": 10
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 18,
+          "z": 1,
+          "z2": 2
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 18,
+          "z": 3,
+          "z2": 7
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 18,
+          "z": 8
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 18,
+          "z": 9,
+          "z2": 10
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 2,
+          "z": 1,
+          "x2": 3
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 4,
+          "z": 1,
+          "x2": 10
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 11,
+          "z": 1,
+          "x2": 13
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 14,
+          "z": 1,
+          "x2": 17
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 2,
+          "z": 10,
+          "x2": 5
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 8,
+          "z": 10,
+          "x2": 11
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 12,
+          "z": 10
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 13,
+          "z": 10,
+          "x2": 15
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 13,
+          "z": 11
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 15,
+          "z": 11
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 12,
+          "z": 2,
+          "z2": 5
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 12,
+          "z": 6
+        }
+      ]
+    },
+    {
+      "title": "Meşe merdiven • 2. basamak",
+      "instruction": "Meşe tahtalarını döşe. Girişten arka cepheye doğru bakıp iki meşe merdiveni düz koy. Basamaklar arka cepheye doğru yükselsin.",
+      "y": 3,
+      "areas": [
+        {
+          "block": "minecraft:oak_planks",
+          "x": 3,
+          "z": 4,
+          "x2": 4,
+          "z2": 6
+        },
+        {
+          "block": "minecraft:oak_stairs",
+          "facing": "north",
+          "half": "bottom",
+          "x": 3,
+          "z": 7,
+          "x2": 4
+        }
+      ]
+    },
+    {
+      "title": "Giriş katı • 3. sıra",
+      "instruction": "İki geçidin üstünü camla bağla. Doğudaki girişin yanında dik meşe güneş kırıcıları devam ettir.",
+      "y": 4,
+      "areas": [
+        {
+          "block": "minecraft:white_concrete",
+          "x": 1,
+          "z": 1,
+          "z2": 2
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 1,
+          "z": 3,
+          "z2": 7
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 1,
+          "z": 8
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 1,
+          "z": 9,
+          "z2": 10
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 18,
+          "z": 1,
+          "z2": 2
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 18,
+          "z": 3,
+          "z2": 7
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 18,
+          "z": 8
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 18,
+          "z": 9,
+          "z2": 10
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 2,
+          "z": 1,
+          "x2": 3
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 4,
+          "z": 1,
+          "x2": 10
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 11,
+          "z": 1,
+          "x2": 13
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 14,
+          "z": 1,
+          "x2": 17
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 2,
+          "z": 10,
+          "x2": 5
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 6,
+          "z": 10,
+          "x2": 7
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 8,
+          "z": 10,
+          "x2": 11
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 12,
+          "z": 10
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 13,
+          "z": 10,
+          "x2": 15
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 16,
+          "z": 10,
+          "x2": 17
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 13,
+          "z": 11
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 15,
+          "z": 11
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 12,
+          "z": 2,
+          "z2": 5
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 12,
+          "z": 6
+        }
+      ]
+    },
+    {
+      "title": "Meşe merdiven • 3. basamak",
+      "instruction": "Meşe tahtalarını döşe. Girişten arka cepheye doğru bakıp iki meşe merdiveni düz koy. Basamaklar arka cepheye doğru yükselsin.",
+      "y": 4,
+      "areas": [
+        {
+          "block": "minecraft:oak_planks",
+          "x": 3,
+          "z": 4,
+          "x2": 4,
+          "z2": 5
+        },
+        {
+          "block": "minecraft:oak_stairs",
+          "facing": "north",
+          "half": "bottom",
+          "x": 3,
+          "z": 6,
+          "x2": 4
+        }
+      ]
+    },
+    {
+      "title": "Giriş katı • 4. sıra",
+      "instruction": "Son cam sırasını bitir. Üst döşeme bu seviyenin üstüne oturacak.",
+      "y": 5,
+      "areas": [
+        {
+          "block": "minecraft:white_concrete",
+          "x": 1,
+          "z": 1,
+          "z2": 2
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 1,
+          "z": 3,
+          "z2": 7
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 1,
+          "z": 8
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 1,
+          "z": 9,
+          "z2": 10
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 18,
+          "z": 1,
+          "z2": 2
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 18,
+          "z": 3,
+          "z2": 7
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 18,
+          "z": 8
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 18,
+          "z": 9,
+          "z2": 10
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 2,
+          "z": 1,
+          "x2": 3
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 4,
+          "z": 1,
+          "x2": 10
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 11,
+          "z": 1,
+          "x2": 13
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 14,
+          "z": 1,
+          "x2": 17
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 2,
+          "z": 10,
+          "x2": 5
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 6,
+          "z": 10,
+          "x2": 7
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 8,
+          "z": 10,
+          "x2": 11
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 12,
+          "z": 10
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 13,
+          "z": 10,
+          "x2": 15
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 16,
+          "z": 10,
+          "x2": 17
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 13,
+          "z": 11
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 15,
+          "z": 11
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 12,
+          "z": 2,
+          "z2": 5
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 12,
+          "z": 6
+        }
+      ]
+    },
+    {
+      "title": "Meşe merdiven • 4. basamak",
+      "instruction": "Meşe tahtalarını döşe. Girişten arka cepheye doğru bakıp iki meşe merdiveni düz koy. Basamaklar arka cepheye doğru yükselsin.",
+      "y": 5,
+      "areas": [
+        {
+          "block": "minecraft:oak_planks",
+          "x": 3,
+          "z": 4,
+          "x2": 4
+        },
+        {
+          "block": "minecraft:oak_stairs",
+          "facing": "north",
+          "half": "bottom",
+          "x": 3,
+          "z": 5,
+          "x2": 4
+        }
+      ]
+    },
+    {
+      "title": "Kat arası • beyaz balkon çerçevesi",
+      "instruction": "Beyaz şeridi cepheden bir blok taşır. Saçak altında geçici destek kullan. İçeride merdiven boşluğunu koru.",
+      "y": 6,
+      "areas": [
+        {
+          "block": "minecraft:white_concrete",
+          "x": 0,
+          "z": 0,
+          "x2": 19
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 0,
+          "z": 1,
+          "z2": 11
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 1,
+          "z": 11,
+          "x2": 19
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 19,
+          "z": 1,
+          "z2": 10
+        }
+      ]
+    },
+    {
+      "title": "Üst kat ve açık teras",
+      "instruction": "Merdiven üstünde 2×3 boşluk bırak. Arka cepheye bakıp son iki merdiveni yerleştir. Meşe döşemeyi balkona uzat.",
+      "y": 6,
+      "areas": [
+        {
+          "block": "minecraft:oak_planks",
+          "x": 1,
+          "z": 1,
+          "x2": 18,
+          "z2": 3
+        },
+        {
+          "block": "minecraft:oak_planks",
+          "x": 1,
+          "z": 4,
+          "x2": 2,
+          "z2": 7
+        },
+        {
+          "block": "minecraft:oak_stairs",
+          "facing": "north",
+          "half": "bottom",
+          "x": 3,
+          "z": 4,
+          "x2": 4
+        },
+        {
+          "block": "minecraft:oak_planks",
+          "x": 5,
+          "z": 4,
+          "x2": 18,
+          "z2": 7
+        },
+        {
+          "block": "minecraft:oak_planks",
+          "x": 1,
+          "z": 8,
+          "x2": 18,
+          "z2": 10
+        }
+      ]
+    },
+    {
+      "title": "Cam balkon korkuluğu",
+      "instruction": "Beyaz çıkmanın dışını camla çevir. Merdiven boşluğunun doğusuna cam korkuluk ekle. Kuzey çıkışı boş kalsın.",
+      "y": 7,
+      "areas": [
+        {
+          "block": "minecraft:glass",
+          "x": 0,
+          "z": 0,
+          "x2": 19
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 0,
+          "z": 1,
+          "z2": 11
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 1,
+          "z": 11,
+          "x2": 19
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 19,
+          "z": 1,
+          "z2": 10
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 5,
+          "z": 5,
+          "z2": 7
+        }
+      ]
+    },
+    {
+      "title": "Üst kat • 1. sıra",
+      "instruction": "İki odanın arasındaki geçidi, balkon çıkışını ve doğu terasına açılan kapı boşluğunu açık bırak. Kütükleri dik yerleştir.",
+      "y": 7,
+      "areas": [
+        {
+          "block": "minecraft:white_concrete",
+          "x": 2,
+          "z": 1,
+          "z2": 8
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 3,
+          "z": 1
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 4,
+          "z": 1,
+          "x2": 8
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 9,
+          "z": 1,
+          "x2": 11
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 12,
+          "z": 1,
+          "x2": 15
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 16,
+          "z": 1,
+          "z2": 2
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 16,
+          "z": 3,
+          "z2": 4
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 16,
+          "z": 7,
+          "z2": 8
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 6,
+          "z": 8
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 9,
+          "z": 8
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 10,
+          "z": 8
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 11,
+          "z": 8,
+          "x2": 14
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 15,
+          "z": 8
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 10,
+          "z": 2,
+          "z2": 4
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 10,
+          "z": 7
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 5,
+          "z": 8
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 3,
+          "z": 8,
+          "x2": 4
+        }
+      ]
+    },
+    {
+      "title": "Üst kat • 2. sıra",
+      "instruction": "İki odanın arasındaki geçidi, balkon çıkışını ve doğu terasına açılan kapı boşluğunu açık bırak. Kütükleri dik yerleştir.",
+      "y": 8,
+      "areas": [
+        {
+          "block": "minecraft:white_concrete",
+          "x": 2,
+          "z": 1,
+          "z2": 8
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 3,
+          "z": 1
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 4,
+          "z": 1,
+          "x2": 8
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 9,
+          "z": 1,
+          "x2": 11
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 12,
+          "z": 1,
+          "x2": 15
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 16,
+          "z": 1,
+          "z2": 2
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 16,
+          "z": 3,
+          "z2": 4
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 16,
+          "z": 7,
+          "z2": 8
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 6,
+          "z": 8
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 9,
+          "z": 8
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 10,
+          "z": 8
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 11,
+          "z": 8,
+          "x2": 14
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 15,
+          "z": 8
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 10,
+          "z": 2,
+          "z2": 4
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 10,
+          "z": 7
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 5,
+          "z": 8
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 3,
+          "z": 8,
+          "x2": 4
+        }
+      ]
+    },
+    {
+      "title": "Üst kat • 3. sıra",
+      "instruction": "Geçitlerin üstünü tamamla. Havuz cephesindeki meşe şeritlerin arasına geniş cam paneller yerleştir.",
+      "y": 9,
+      "areas": [
+        {
+          "block": "minecraft:white_concrete",
+          "x": 2,
+          "z": 1,
+          "z2": 8
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 3,
+          "z": 1
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 4,
+          "z": 1,
+          "x2": 8
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 9,
+          "z": 1,
+          "x2": 11
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 12,
+          "z": 1,
+          "x2": 15
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 16,
+          "z": 1,
+          "z2": 2
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 16,
+          "z": 3,
+          "z2": 4
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 16,
+          "z": 5,
+          "z2": 6
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 16,
+          "z": 7,
+          "z2": 8
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 6,
+          "z": 8
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 7,
+          "z": 8,
+          "x2": 8
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 9,
+          "z": 8
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 10,
+          "z": 8
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 11,
+          "z": 8,
+          "x2": 14
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 15,
+          "z": 8
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 10,
+          "z": 2,
+          "z2": 4
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 10,
+          "z": 5,
+          "z2": 6
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 10,
+          "z": 7
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 5,
+          "z": 8
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 3,
+          "z": 8,
+          "x2": 4
+        }
+      ]
+    },
+    {
+      "title": "Üst kat • 4. sıra",
+      "instruction": "Geçitlerin üstünü tamamla. Havuz cephesindeki meşe şeritlerin arasına geniş cam paneller yerleştir.",
+      "y": 10,
+      "areas": [
+        {
+          "block": "minecraft:white_concrete",
+          "x": 2,
+          "z": 1,
+          "z2": 8
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 3,
+          "z": 1
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 4,
+          "z": 1,
+          "x2": 8
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 9,
+          "z": 1,
+          "x2": 11
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 12,
+          "z": 1,
+          "x2": 15
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 16,
+          "z": 1,
+          "z2": 2
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 16,
+          "z": 3,
+          "z2": 4
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 16,
+          "z": 5,
+          "z2": 6
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 16,
+          "z": 7,
+          "z2": 8
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 6,
+          "z": 8
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 7,
+          "z": 8,
+          "x2": 8
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 9,
+          "z": 8
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 10,
+          "z": 8
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 11,
+          "z": 8,
+          "x2": 14
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 15,
+          "z": 8
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 10,
+          "z": 2,
+          "z2": 4
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 10,
+          "z": 5,
+          "z2": 6
+        },
+        {
+          "block": "minecraft:stripped_oak_log",
+          "axis": "y",
+          "x": 10,
+          "z": 7
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 5,
+          "z": 8
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 3,
+          "z": 8,
+          "x2": 4
+        }
+      ]
+    },
+    {
+      "title": "Düz çatı • dış hat",
+      "instruction": "Beyaz betonla üst katın çevresine bir blok taşan ince bir saçak kur. Dış köşelerde geçici blok kullanabilirsin.",
+      "y": 11,
+      "areas": [
+        {
+          "block": "minecraft:white_concrete",
+          "x": 1,
+          "z": 0,
+          "x2": 17
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 1,
+          "z": 1,
+          "z2": 9
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 2,
+          "z": 9,
+          "x2": 17
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 17,
+          "z": 1,
+          "z2": 8
+        }
+      ]
+    },
+    {
+      "title": "Çatı • iki ışıklık",
+      "instruction": "Çatıyı kapat. Merdiven ve yatak odasının üstündeki boşluklara cam yerleştir. Geçici destekleri kaldır ve havuzu kontrol et.",
+      "y": 11,
+      "areas": [
+        {
+          "block": "minecraft:white_concrete",
+          "x": 2,
+          "z": 1,
+          "x2": 16,
+          "z2": 2
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 2,
+          "z": 3
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 2,
+          "z": 4,
+          "z2": 6
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 3,
+          "z": 3,
+          "x2": 5,
+          "z2": 6
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 6,
+          "z": 3,
+          "x2": 11,
+          "z2": 6
+        },
+        {
+          "block": "minecraft:glass",
+          "x": 12,
+          "z": 3,
+          "x2": 14,
+          "z2": 6
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 15,
+          "z": 3,
+          "x2": 16,
+          "z2": 6
+        },
+        {
+          "block": "minecraft:white_concrete",
+          "x": 2,
+          "z": 7,
+          "x2": 16,
+          "z2": 8
+        }
+      ]
+    }
+  ]
+}

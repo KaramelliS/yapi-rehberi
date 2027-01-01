@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "tr.yapi.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["SmoothGlyphMixin"],
+  "injectors": {"defaultRequire": 1}
+}

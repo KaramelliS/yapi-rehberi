@@ -1,0 +1,156 @@
+{
+  "title": "Orman çardağı",
+  "steps": [
+    {
+      "title": "Taş temel",
+      "instruction": "Düz zeminde kuzeybatı köşesinden başla. Doğuya 7, güneye 5 blokluk bir dikdörtgeni kırık taşla doldur.",
+      "y": 0,
+      "areas": [
+        {
+          "block": "minecraft:cobblestone",
+          "x": 0,
+          "z": 0,
+          "x2": 6,
+          "z2": 4
+        }
+      ]
+    },
+    {
+      "title": "Meşe ayaklar",
+      "instruction": "Dört köşeye dik birer meşe kütüğü koy. Ortayı açık bırak.",
+      "y": 1,
+      "areas": [
+        {
+          "block": "minecraft:oak_log",
+          "x": 0,
+          "z": 0
+        },
+        {
+          "block": "minecraft:oak_log",
+          "x": 0,
+          "z": 4
+        },
+        {
+          "block": "minecraft:oak_log",
+          "x": 6,
+          "z": 0
+        },
+        {
+          "block": "minecraft:oak_log",
+          "x": 6,
+          "z": 4
+        }
+      ]
+    },
+    {
+      "title": "Direklerin ikinci katı",
+      "instruction": "Her direğin üstüne bir kütük daha koy.",
+      "y": 2,
+      "areas": [
+        {
+          "block": "minecraft:oak_log",
+          "x": 0,
+          "z": 0
+        },
+        {
+          "block": "minecraft:oak_log",
+          "x": 0,
+          "z": 4
+        },
+        {
+          "block": "minecraft:oak_log",
+          "x": 6,
+          "z": 0
+        },
+        {
+          "block": "minecraft:oak_log",
+          "x": 6,
+          "z": 4
+        }
+      ]
+    },
+    {
+      "title": "Üst direkler",
+      "instruction": "Kütükleri bir kat daha yükselt. Her köşe üç blok yüksek olmalı.",
+      "y": 3,
+      "areas": [
+        {
+          "block": "minecraft:oak_log",
+          "x": 0,
+          "z": 0
+        },
+        {
+          "block": "minecraft:oak_log",
+          "x": 0,
+          "z": 4
+        },
+        {
+          "block": "minecraft:oak_log",
+          "x": 6,
+          "z": 0
+        },
+        {
+          "block": "minecraft:oak_log",
+          "x": 6,
+          "z": 4
+        }
+      ]
+    },
+    {
+      "title": "Çatı kenarları",
+      "instruction": "Kuzey ve güneyde iki direğin arasını ladin tahtasıyla birleştir. Sıralara köşelerin üstünü de dahil et.",
+      "y": 4,
+      "areas": [
+        {
+          "block": "minecraft:spruce_planks",
+          "x": 0,
+          "z": 0,
+          "x2": 6,
+          "z2": 0
+        },
+        {
+          "block": "minecraft:spruce_planks",
+          "x": 0,
+          "z": 4,
+          "x2": 6,
+          "z2": 4
+        }
+      ]
+    },
+    {
+      "title": "Çatı eğimi",
+      "instruction": "Her sıranın iç kenarına bir sıra daha ekle. Yeni sıraları bir blok yükseltmek için geçici destek kullan.",
+      "y": 5,
+      "areas": [
+        {
+          "block": "minecraft:spruce_planks",
+          "x": 0,
+          "z": 1,
+          "x2": 6,
+          "z2": 1
+        },
+        {
+          "block": "minecraft:spruce_planks",
+          "x": 0,
+          "z": 3,
+          "x2": 6,
+          "z2": 3
+        }
+      ]
+    },
+    {
+      "title": "Mahya",
+      "instruction": "Ortadaki boşluğun bir blok üstüne doğu-batı yönünde 7 koyu meşe tahtası diz. Geçici destekleri kaldır.",
+      "y": 6,
+      "areas": [
+        {
+          "block": "minecraft:dark_oak_planks",
+          "x": 0,
+          "z": 2,
+          "x2": 6,
+          "z2": 2
+        }
+      ]
+    }
+  ]
+}

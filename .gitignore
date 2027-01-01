@@ -1,0 +1,8 @@
+.gradle/
+.jdk/
+build/
+run/
+logs/
+mcp/node_modules/
+kurulum/
+mcp/local.json

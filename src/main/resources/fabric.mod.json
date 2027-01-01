@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "yapirehberi",
+  "version": "0.11.0",
+  "icon": "assets/yapirehberi/icon.png",
+  "name": "Yapı Rehberi",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "tr.yapi.Guide"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.4.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "yapirehberi.mixins.json"
+  ]
+}
